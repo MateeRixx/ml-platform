@@ -8,7 +8,6 @@ version = "0.1.0"
 description = "Production-style FastAPI service for real-time fraud-risk scoring."
 readme = "README.md"
 requires-python = ">=3.11,<3.15"
-authors = [{ name = "Diogo Ribeiro" }]
 dependencies = [
     "DataExcept>=1.7,<2.0",
     "fastapi>=0.115,<1.0",
